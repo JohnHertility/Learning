@@ -1,0 +1,5 @@
+.env
+.node_modules
+
+weather/node_modules
+simple_api/node_modules
